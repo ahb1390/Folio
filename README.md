@@ -137,3 +137,4 @@ npm run test:e2e
 The Rust tests use a real loopback HTTP server and require permission to open local sockets. Browser tests use an installed Google Chrome (`channel: 'chrome'`); install it first or change the channel in `playwright.config.js` to your installed Playwright browser. They render the included three-page fixture (two text pages and a blank page). Only the desktop IPC boundary is replaced in browser tests; the Rust tests cover the real HTTP transport.
 
 PDF rendering and selection use [Mozilla PDF.js](https://mozilla.github.io/pdf.js/examples/), bundled locally under its Apache 2.0 license.
+<!-- CI verification trigger; temporary and will be removed after the package build is checked. -->
